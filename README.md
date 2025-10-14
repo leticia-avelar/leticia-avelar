@@ -11,7 +11,8 @@
 - Java e Spring Boot  
 - HTML, CSS e fundamentos de front-end  
 - Git e GitHub
-- PYTHON
+- Python
+
 
 ---
 
